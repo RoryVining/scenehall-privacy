@@ -5,12 +5,12 @@ title: Scenehall Privacy Policy
 # Scenehall Privacy Policy
 
 **App:** Scenehall (`com.scenehall.app`)
-**Developer:** Rory Vining, Australia
+**Developer:** Fastcomm Data Solutions, QLD, Australia
 **Effective date:** 26 November 2026
 
 ## Summary
 
-I (the developer) do not collect, store or share your personal data. The app shows ads from Google AdMob, and Google may collect some data as described below.
+Fastcomm Data Solutions does not collect, store or share your personal data. The app shows ads from Google AdMob, and Google may collect some data as described below.
 
 ## What the app does with your content
 
@@ -27,7 +27,7 @@ Scenehall shows ads using Google AdMob (Google Mobile Ads SDK). Ads are a banner
 - app interactions (for example, ad views and taps)
 - diagnostics and crash data
 
-I do not receive or store the advertising ID, location, or ad interaction data. Google does, under its own policy.
+Fastcomm Data Solutions does not receive or store the advertising ID, location, or ad interaction data. Google does, under its own policy.
 
 Learn more:
 
@@ -61,7 +61,7 @@ Scenehall is not directed at children under 13.
 
 ## Deleting your data
 
-Everything the app creates stays on your device. To delete it, clear the app's data or uninstall the app. Files you saved to `Pictures/Scenehall` or `Movies/Scenehall` can be deleted from your gallery or file manager. I hold no account and no server copy to delete.
+Everything the app creates stays on your device. To delete it, clear the app's data or uninstall the app. Files you saved to `Pictures/Scenehall` or `Movies/Scenehall` can be deleted from your gallery or file manager. Fastcomm Data Solutions holds no account and no server copy to delete.
 
 ## Changes
 
@@ -69,4 +69,4 @@ If this policy changes, the updated version will be posted on this page with a n
 
 ## Contact
 
-Questions about this policy: [roryvining@gmail.com](mailto:roryvining@gmail.com)
+Questions about this policy: [romega_x@orica.com](mailto:romega_x@orica.com)
