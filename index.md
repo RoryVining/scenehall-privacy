@@ -69,4 +69,4 @@ If this policy changes, the updated version will be posted on this page with a n
 
 ## Contact
 
-Questions about this policy: [romega_x@orica.com](mailto:romega_x@orica.com)
+Questions about this policy: [roryvining@gmail.com](mailto:roryvining@gmail.com)
